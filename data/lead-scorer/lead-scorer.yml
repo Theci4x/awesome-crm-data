@@ -1,0 +1,13 @@
+name: "Lead Scorer"
+description: "CRM and customer acquisition workspace that AI assistants can work in through a hosted MCP server over OAuth. Teams keep leads, companies and a sales pipeline, qualify prospects against criteria for each offer, and review outreach drafts before they are sent."
+source_url: "https://lead-scorer.com/"
+category: "AI Native CRM"
+tags:
+  - "AI Powered"
+  - "API"
+  - "Freemium"
+  - "SaaS"
+featured: false
+icon_url: "https://raw.githubusercontent.com/nymphar-ai/lead-scorer-plugin/466f8005185bf2b3d2c2374ed349e2d2b78a9020/plugins/lead-scorer-outreach/assets/logo.png"
+markdown: "## Overview\n\nLead Scorer is a cloud CRM for B2B teams, run by the French company Nymphar.AI. It imports a LinkedIn network from a CSV file or a Chrome extension, and keeps leads, companies, lists, notes and a pipeline. Claude, ChatGPT, Cursor and Codex can work in the same workspace over MCP.\n\n## Features\n\n- Leads, companies, lists, segments and tags, with a pipeline and a lead timeline\n- Scoring of companies and decision-makers against criteria for each product\n- LinkedIn and email outreach drafts that a person approves before sending\n- CSV export\n- MCP server with OAuth sign-in, included in the free plan\n\n## Pricing\n\nFreemium. The CRM and MCP access are free; Pro is €99 per month with 1,000 credits for enrichment and scoring. One-time credit packs start at €49.\n\n## Links\n\n- Website: <https://lead-scorer.com/>\n- Pricing: <https://lead-scorer.com/#pricing>\n- MCP connection guide: <https://lead-scorer.com/docs/mcp>\n"
+updated_at: "2026-12-14 09:40"
